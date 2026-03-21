@@ -32,7 +32,7 @@ const SKILL_DATA = [
     CATEGORY: "DEV TOOLS",
     ITEMS: [
       { name: "Git", icon: "git.png" },
-      { name: "GitHub", icon: "https://simpleicons.org/icons/github.svg" },
+      { name: "GitHub", icon: "github.svg" },
       { name: "Postman", icon: "postman.png" },
     ],
   },

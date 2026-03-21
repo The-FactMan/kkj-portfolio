@@ -1,7 +1,9 @@
+import { useState } from "react";
 import { FaGithub, FaEnvelope, FaArrowUp } from "react-icons/fa";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
+  const [copied, setCopied] = useState(false);
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -9,7 +11,8 @@ const Footer = () => {
 
   const copyEmail = () => {
     navigator.clipboard.writeText("odgwmcsoqw@naver.com");
-    alert("이메일 주소가 복사되었습니다.");
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
   };
 
   return (
@@ -69,6 +72,12 @@ const Footer = () => {
           and Tailwind CSS
         </div>
       </div>
+
+      {copied && (
+        <div className="fixed bottom-6 left-1/2 -translate-x-1/2 bg-slate-700 text-white text-sm px-5 py-2.5 rounded-full shadow-lg z-50 pointer-events-none">
+          이메일이 클립보드에 복사되었습니다 ✓
+        </div>
+      )}
     </footer>
   );
 };

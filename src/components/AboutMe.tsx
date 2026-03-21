@@ -64,8 +64,7 @@ const AboutMe = () => {
                   alt="김기정"
                   className="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105"
                   onError={(e) => {
-                    e.currentTarget.src =
-                      "https://via.placeholder.com/300x400?text=No+Image";
+                    e.currentTarget.style.display = "none";
                   }}
                 />
                 <div className="absolute inset-0 shadow-[inset_0_0_50px_rgba(0,0,0,0.06)] pointer-events-none" />

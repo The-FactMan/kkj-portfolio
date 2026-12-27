@@ -43,7 +43,7 @@ const Footer = () => {
           <div className="flex flex-col items-center md:items-end gap-4">
             <div className="flex gap-4">
               <a
-                href="https://github.com/KimGiJeong1101"
+                href="https://github.com/The-FactMan"
                 target="_blank"
                 rel="noreferrer"
                 className="p-3 rounded-full bg-slate-800 hover:bg-slate-700 transition-all"

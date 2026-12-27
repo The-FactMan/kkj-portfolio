@@ -3,7 +3,7 @@
 개발자 **김기정**의 개인 포트폴리오 웹사이트입니다.
 React + TypeScript + Tailwind CSS 로 제작되었으며, GitHub Pages 에 배포되어 있습니다.
 
-**라이브 데모**: [https://kimgijeong1101.github.io/kkj-portfolio](https://kimgijeong1101.github.io/kkj-portfolio)
+**라이브 데모**: [https://the-factman.github.io/kkj-portfolio](https://the-factman.github.io/kkj-portfolio)
 
 ---
 
@@ -85,7 +85,7 @@ Renewal_Portfolio/
 ### 1. 저장소 클론
 
 ```bash
-git clone https://github.com/KimGiJeong1101/kkj-portfolio.git
+git clone https://github.com/The-FactMan/kkj-portfolio.git
 cd kkj-portfolio
 ```
 

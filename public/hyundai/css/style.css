@@ -1,5 +1,6 @@
 *{margin: 0; padding: 0;}
 ul{list-style: none;}
+.carousel-item video{background: black;} /* 영상을 받는 동안 흰 화면이 번쩍이지 않게 */
 
 
 .navbar a{color: gray !important;}

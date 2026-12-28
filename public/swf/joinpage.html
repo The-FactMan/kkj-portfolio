@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>챌린지 신청하기</title>
+    <title>챌린지 신청하기 (학습용)</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -73,6 +73,12 @@
             margin-bottom: 15px;
         }
 
+        .notice {
+            font-size: 13px;
+            color: #c0392b;
+            margin-bottom: 15px;
+        }
+
         .file-label {
             text-align: left;
             font-size: 12px;
@@ -82,8 +88,10 @@
 </head>
 <body>
     <div>
-        <form action="/register" method="post">
+        <!-- 받을 서버가 없는 연습용 화면이라 전송하지 않는다 -->
+        <form onsubmit="alert('연습용 화면이라 신청 내용은 전송되지 않습니다.'); return false;">
             <h1>챌린지 신청하기</h1>
+            <p class="notice">연습용 화면입니다. 실제 개인정보를 입력하지 마세요.</p>
             
             <div class="form-group">
                 <label for="name">이름</label>

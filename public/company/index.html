@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>글로벌아이티인재개발원</title>
+    <title>글로벌아이티인재개발원 따라 만들기 (학습용)</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" integrity="sha512-c42qTSw/wPZ3/5LBzD+Bw5f7bSF2oxou6wEb+I/lqeaKV5FDIfMvvRp772y4jcJLKuGUOpbJMdg/BTl50fJYAw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
@@ -73,6 +73,10 @@
     </style>
 </head>
 <body id="myPage">
+    <!-- 실제 사이트로 오해하지 않도록 화면 아래에 항상 띄운다 -->
+    <div style="position:fixed; left:0; right:0; bottom:0; z-index:100000; padding:6px 10px; background:#222; color:#fff; font:13px/1.4 sans-serif; text-align:center;">
+        학습용으로 만든 비공식 페이지입니다. 신청 내용은 전송되지 않습니다.
+    </div>
     <!-- Navigation --------------------------------------------------------------------------------------------->
     <nav class="navbar navbar-default navbar-fixed-top">
         <div class="container">
@@ -230,31 +234,36 @@
     <!-- 오시는 길 -------------------------------------------------------------------------------------------------------->
     <div id="roadmap" class="container-fluid" style="padding:60px 0px">
         <h2 class="text-center">오시는 길</h2>
-        <div id="map" style="width:100%;height:350px;"></div>
+        <div id="map" class="text-center" style="width:100%;height:350px;"></div>
 
         <script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=936f8ba522f2ece3262e394e1c489a52"></script>
         <script>
-        var mapContainer = document.getElementById('map'), // 지도를 표시할 div 
-            mapOption = { 
-                center: new kakao.maps.LatLng(37.4809094, 126.9520957), // 지도의 중심좌표
-                level: 3 // 지도의 확대 레벨
-            };
+        // 카카오에 등록하지 않은 주소에서는 지도 스크립트가 내려오지 않는다
+        if (!window.kakao) {
+            document.getElementById('map').textContent = '지도를 불러오지 못했습니다. 주소: 서울시 관악구 남부순환로 1820';
+        } else {
+            var mapContainer = document.getElementById('map'), // 지도를 표시할 div 
+                mapOption = { 
+                    center: new kakao.maps.LatLng(37.4809094, 126.9520957), // 지도의 중심좌표
+                    level: 3 // 지도의 확대 레벨
+                };
 
-        var map = new kakao.maps.Map(mapContainer, mapOption); // 지도를 생성합니다
+            var map = new kakao.maps.Map(mapContainer, mapOption); // 지도를 생성합니다
 
-        // 마커가 표시될 위치입니다 
-        var markerPosition  = new kakao.maps.LatLng(37.4809094, 126.9520957); 
+            // 마커가 표시될 위치입니다 
+            var markerPosition  = new kakao.maps.LatLng(37.4809094, 126.9520957); 
 
-        // 마커를 생성합니다
-        var marker = new kakao.maps.Marker({
-            position: markerPosition
-        });
+            // 마커를 생성합니다
+            var marker = new kakao.maps.Marker({
+                position: markerPosition
+            });
 
-        // 마커가 지도 위에 표시되도록 설정합니다
-        marker.setMap(map);
+            // 마커가 지도 위에 표시되도록 설정합니다
+            marker.setMap(map);
 
-        // 아래 코드는 지도 위의 마커를 제거하는 코드입니다
-        // marker.setMap(null);    
+            // 아래 코드는 지도 위의 마커를 제거하는 코드입니다
+            // marker.setMap(null);    
+        }
         </script>
     </div>
 

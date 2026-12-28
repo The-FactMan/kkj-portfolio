@@ -52,7 +52,7 @@ export const TEAM_PROJECTS: ProjectData[] = [
       "가족의 사업 아이템을 모티브로 하여, 사용자 경험(UX)과 안정적인 데이터 처리를 목표로 개발한 쇼핑몰입니다.",
     DETAILS: [
       "Spring Boot & JPA를 활용한 RESTful API 서버 구축",
-      "Redux와 Recoil을 활용하여 복잡한 쇼핑몰 상태 관리 최적화",
+      "Recoil을 활용한 로그인·상품·장바구니·주문 상태 관리",
       "Spring Security와 JWT를 연동한 보안 인증 체계 구현",
       "주소 API 및 소셜 로그인 연동을 통한 사용자 편의성 증대",
     ],
@@ -61,7 +61,6 @@ export const TEAM_PROJECTS: ProjectData[] = [
       "React",
       "MariaDB",
       "JPA",
-      "Redux",
       "Recoil",
       "JWT",
       "TailwindCSS",
@@ -81,7 +80,7 @@ export const TEAM_PROJECTS: ProjectData[] = [
     DETAILS: [
       "Spring MVC 패턴을 적용한 구조적이고 유지보수가 용이한 설계",
       "MyBatis를 활용한 동적 쿼리 작성 및 데이터베이스 페이징 처리",
-      "Spring Security 기반의 계정 권한 제어 및 보안 강화",
+      "관리자 비밀번호를 확인한 뒤 기사를 등록·수정·삭제하는 관리 기능 구현",
       "Ajax 비동기 통신을 활용한 실시간 댓글 기능 구현",
     ],
     TECH: [
@@ -89,10 +88,8 @@ export const TEAM_PROJECTS: ProjectData[] = [
       "Java",
       "MyBatis",
       "OracleDB",
-      "Spring Security",
       "jQuery",
     ],
-    GIT_URL: "https://github.com/The-FactMan/News-Project",
     VIDEO_URL: "https://www.youtube.com/watch?v=bY7bONpr8qU",
     PAGE_URL: "",
   },
@@ -136,17 +133,17 @@ export const TOY_PROJECTS: ProjectData[] = [
   },
   {
     TITLE: "제품키 관리 사이트",
-    SUBTITLE: "MERN 스택 기반 라이선스 관리 도구",
+    SUBTITLE: "React & Node.js 기반 라이선스 관리 도구",
     DATE: "2024.10",
     DESCRIPTION:
       "다양한 소프트웨어 제품키를 체계적으로 관리하기 위한 풀스택 프로젝트로, 안정적인 백엔드 통신에 집중했습니다.",
     DETAILS: [
       "Node.js & Express를 활용한 RESTful API 서버 구축",
       "PostgreSQL을 사용하여 정형화된 제품 데이터 관리 및 관계 설계",
-      "Axios 인터셉터를 활용한 백엔드-프론트엔드 비동기 통신 최적화",
-      "MUI 컴포넌트 커스텀을 통한 효율적인 관리자 대시보드 UI 구현",
+      "Axios를 활용한 백엔드-프론트엔드 비동기 통신 구현",
+      "Tailwind CSS 기반 관리 화면 UI 구현",
     ],
-    TECH: ["React", "Node.js", "Express", "PostgreSQL", "MUI", "Axios"],
+    TECH: ["React", "Node.js", "Express", "PostgreSQL", "Tailwind CSS", "Axios"],
     GIT_URL: "https://github.com/The-FactMan/KeyManager",
   },
   {

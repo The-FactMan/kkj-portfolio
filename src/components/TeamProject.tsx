@@ -58,6 +58,7 @@ const TeamProject = () => {
                   {project.GIT_URL && (
                     <a
                       href={project.GIT_URL}
+                      aria-label={`${project.TITLE} GitHub 저장소`}
                       target="_blank"
                       rel="noreferrer"
                       className="hover:text-slate-900 transition-colors"
@@ -68,6 +69,7 @@ const TeamProject = () => {
                   {project.PAGE_URL && (
                     <a
                       href={project.PAGE_URL}
+                      aria-label={`${project.TITLE} 사이트`}
                       target="_blank"
                       rel="noreferrer"
                       className="hover:text-slate-900 transition-colors"
@@ -78,6 +80,7 @@ const TeamProject = () => {
                   {project.VIDEO_URL && (
                     <a
                       href={project.VIDEO_URL}
+                      aria-label={`${project.TITLE} 시연 영상`}
                       target="_blank"
                       rel="noreferrer"
                       className="hover:text-slate-900 transition-colors"

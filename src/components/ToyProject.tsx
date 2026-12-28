@@ -41,6 +41,7 @@ const ToyProject = () => {
               {project.GIT_URL && (
                 <a
                   href={project.GIT_URL}
+                  aria-label={`${project.TITLE} GitHub 저장소`}
                   target="_blank"
                   rel="noreferrer"
                   className="hover:text-slate-700 transition-colors"
@@ -51,6 +52,7 @@ const ToyProject = () => {
               {project.PAGE_URL && (
                 <a
                   href={project.PAGE_URL}
+                  aria-label={`${project.TITLE} 사이트`}
                   target="_blank"
                   rel="noreferrer"
                   className="hover:text-slate-700 transition-colors"
@@ -61,6 +63,7 @@ const ToyProject = () => {
               {project.VIDEO_URL && (
                 <a
                   href={project.VIDEO_URL}
+                  aria-label={`${project.TITLE} 시연 영상`}
                   target="_blank"
                   rel="noreferrer"
                   className="hover:text-slate-700 transition-colors"

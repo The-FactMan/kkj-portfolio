@@ -44,6 +44,7 @@ const Footer = () => {
             <div className="flex gap-4">
               <a
                 href="https://github.com/The-FactMan"
+                aria-label="GitHub 프로필"
                 target="_blank"
                 rel="noreferrer"
                 className="p-3 rounded-full bg-slate-800 hover:bg-slate-700 transition-all"
@@ -52,6 +53,7 @@ const Footer = () => {
               </a>
               <button
                 onClick={copyEmail}
+                aria-label="이메일 복사"
                 className="p-3 rounded-full bg-slate-800 hover:bg-slate-700 transition-all"
               >
                 <FaEnvelope size={18} />

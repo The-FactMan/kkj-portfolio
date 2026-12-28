@@ -108,7 +108,7 @@ export const TEAM_PROJECTS: ProjectData[] = [
       "사용자 인증 및 세션 관리를 통한 회원 기능 구축",
     ],
     TECH: ["Java", "Servlet", "JSP", "JDBC", "OracleDB", "Bootstrap"],
-    GIT_URL: "https://github.com/The-FactMan/Blog-Project",
+    GIT_URL: "",
     VIDEO_URL: "https://www.youtube.com/watch?v=mJ4YHVDsOGA",
     PAGE_URL: "",
   },

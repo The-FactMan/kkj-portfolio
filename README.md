@@ -27,7 +27,7 @@ React + TypeScript + Tailwind CSS 로 제작되었으며, GitHub Pages 에 배�
 | 빌드 도구 | Vite |
 | 스타일링 | Tailwind CSS 4 |
 | 애니메이션 | Framer Motion |
-| 아이콘 | lucide-react, react-icons |
+| 아이콘 | react-icons |
 | 배포 | GitHub Pages |
 
 ---

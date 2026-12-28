@@ -35,16 +35,16 @@ React + TypeScript + Tailwind CSS 로 제작되었으며, GitHub Pages 에 배�
 ## 프로젝트 구조
 
 ```
-Renewal_Portfolio/
+kkj-portfolio/
 │
 ├── public/                     # 정적 파일 (이미지, 영상 등)
 │   ├── 이력서사진.jpg           # 프로필 사진
 │   ├── *.png                   # 스킬 아이콘, 프로젝트 썸네일
 │   ├── github.svg              # GitHub 아이콘
 │   ├── Haksavideo.mp4          # 학사관리 프로그램 시연 영상
-│   ├── hyundai/                # 현대자동차 데모 HTML 페이지
-│   ├── company/                # 글로벌IT 데모 HTML 페이지
-│   └── swf/                    # SWF 홍보페이지 HTML
+│   ├── hyundai/                # 현대자동차 데모 HTML 페이지 (학습용, 비공식)
+│   ├── company/                # 글로벌IT 데모 HTML 페이지 (학습용, 비공식)
+│   └── swf/                    # SWF 홍보페이지 HTML (학습용, 비공식)
 │
 ├── src/
 │   ├── components/             # 화면을 구성하는 컴포넌트들
@@ -79,7 +79,7 @@ Renewal_Portfolio/
 
 ## 로컬 실행 방법
 
-> Node.js 18 이상이 설치되어 있어야 합니다.
+> Node.js 20.19 이상이 설치되어 있어야 합니다.
 > Node.js 설치 확인: 터미널에서 `node -v` 입력
 
 ### 1. 저장소 클론
@@ -132,16 +132,8 @@ export default defineConfig({
 
 ### 배포 절차
 
-```bash
-# 1. 배포용 파일 빌드
-npm run build
-# → dist/ 폴더가 생성됩니다
-
-# 2. gh-pages 브랜치에 배포
-npx gh-pages -d dist
-```
-
-> `gh-pages` 패키지가 없다면 먼저 `npm install -D gh-pages` 로 설치하세요.
+`main` 브랜치에 push하면 GitHub Actions([deploy.yml](.github/workflows/deploy.yml))가 자동으로 빌드해 배포합니다. 따로 실행할 명령은 없습니다.
+배포 결과는 저장소의 **Actions** 탭에서 확인합니다.
 
 ---
 
